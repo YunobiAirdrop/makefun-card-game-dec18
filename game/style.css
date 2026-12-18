@@ -1,0 +1,23 @@
+/* Emberfall Duel page shell: a dark hall around the duelling table. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #120b18; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, 'Times New Roman', serif;
+  background:
+    radial-gradient(1100px 620px at 50% 38%, #2c1a3e 0%, #1a1026 55%, #0d0714 100%);
+}
+#stage { text-align: center; padding: 10px; }
+#table {
+  width: min(1280px, 98vw);
+  height: auto;
+  border-radius: 18px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.75), 0 0 0 3px #3a2450, 0 0 42px rgba(255, 140, 40, 0.14);
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#hint { color: #9d8bb5; font-size: 14px; letter-spacing: 0.04em; margin: 10px 0 2px; }
